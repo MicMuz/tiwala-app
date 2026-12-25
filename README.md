@@ -46,6 +46,7 @@ Read in order when implementing:
 7. **[07 — Architecture, Trust & Security](docs/07-ARCHITECTURE-AND-SECURITY.md)** — Stack, KYC tiers, anti-fraud controls, privacy/defamation safeguards for scam reports, daily reconciliation.
 8. **[08 — Implementation Plan & Agent Tickets](docs/08-IMPLEMENTATION-PLAN.md)** — Monorepo layout and 6 ordered build milestones with acceptance criteria.
 9. **[09 — Legal, Compliance & Solo-Founder Dispute Playbook](docs/09-LEGAL-AND-DISPUTE-PLAYBOOK.md)** — PH checklist (BSP, cyberlibel/defamation safeguards, RA 10173, DTI/SEC/BIR), objective dispute matrix, and no-team solo-founder operating guide.
+10. **[10 — Ecosystem Integration (Tiwala × Sipot × Tara)](docs/10-ECOSYSTEM-INTEGRATION.md)** — Signed partner APIs & webhooks so Tiwala powers Tara Phase 2 escrow and displays optional Sipot trust badges.
 
 ---
 
