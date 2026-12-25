@@ -24,7 +24,7 @@ Tiwala pairs **licensed payment rails** (holding funds legally without parking u
 
 | Decision | Choice |
 | :--- | :--- |
-| **Brand Name** | **Tiwala** (Filipino for *"Trust"*) — unique on iOS & Android |
+| **Brand Name** | **Tiwala** (Filipino for *"Trust"*) — unique on iOS & Android · *global working alias (aka): **Suredo*** |
 | **Core Loop** | Create 5-second deal link → Drop in DM → Buyer funds escrow → Seller delivers proof → Buyer inspects → Release or Dispute |
 | **Who can use?** | Any buyer, seller, freelancer, ticket reseller, or organizer (links open instantly in browser without forcing app install first) |
 | **Scam Protection** | Built-in **Check / Verify** lookup (phone, e-wallet, bank acct, handle) + crowd-verified reporting with evidence |
